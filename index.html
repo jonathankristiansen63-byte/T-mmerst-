@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tømmerstø Brygge | Isbar, butikk, restaurant og marina i Kristiansand</title>
+    <meta
+      name="description"
+      content="Tømmerstø Brygge i Kristiansand samler butikk, isbar, restaurant, drivstoff, marina og sommerstemning ved sjøen."
+    />
+    <meta property="og:title" content="Tømmerstø Brygge" />
+    <meta
+      property="og:description"
+      content="Byens største kuleis, sjømat, butikk, restaurant, drivstoff og sørlandsstemning rett på bryggekanten."
+    />
+    <meta property="og:image" content="assets/marina-hero.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Tømmerstø Brygge hjem">
+        <span class="brand-mark">TB</span>
+        <span>Tømmerstø Brygge</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Åpne meny" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+      <nav class="nav-links" aria-label="Hovedmeny">
+        <a href="#opplev">Opplev</a>
+        <a href="#mat">Mat og is</a>
+        <a href="#praktisk">Praktisk</a>
+        <a href="#besok">Besøk</a>
+      </nav>
+      <a class="header-action" href="tel:+4738020033">
+        <i data-lucide="phone"></i>
+        Ring nå
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Tømmerstø Brygge ved sjøen">
+        <picture>
+          <source srcset="assets/marina-hero.jpg" media="(min-width: 900px)" />
+          <img src="assets/marina-hero.jpg" alt="Tømmerstø Brygge med marina og båter ved sjøen" />
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Kristiansands lille sommersentrum</p>
+          <h1><span>Tømmerstø</span><span>Brygge</span></h1>
+          <p class="hero-copy">
+            Kuleis på bryggekanten, ferske varer i butikken, varm mat fra kjøkkenet
+            og drivstoff til båten når sjøen kaller.
+          </p>
+          <div class="hero-actions" aria-label="Hurtigvalg">
+            <a class="btn btn-primary" href="#besok">
+              <i data-lucide="map-pin"></i>
+              Finn veien
+            </a>
+            <a class="btn btn-secondary" href="#mat">
+              <i data-lucide="ice-cream-bowl"></i>
+              Se fristelsene
+            </a>
+          </div>
+        </div>
+        <div class="dock-panel" aria-label="Nøkkelinformasjon">
+          <div>
+            <strong>4,3/5</strong>
+            <span>Google-rating fra 155 anmeldelser</span>
+          </div>
+          <div>
+            <strong>07-23</strong>
+            <span>Butikk åpen hver dag</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Drivstoff på brygga</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Tjenester">
+        <span>Butikk</span>
+        <span>Isbar</span>
+        <span>Restaurant</span>
+        <span>Drivstoff</span>
+        <span>Marina</span>
+        <span>Propan</span>
+        <span>Post i butikk</span>
+      </section>
+
+      <section class="section intro" id="opplev">
+        <div class="section-kicker">Alt du trenger, rett ved vannet</div>
+        <div class="intro-grid">
+          <div>
+            <h2>Stopp innom før båtturen. Bli litt lenger etterpå.</h2>
+          </div>
+          <div>
+            <p>
+              Tømmerstø Brygge er den typen sted som gjør sommerdagen enkel:
+              handle frokost, fyll drivstoff, kjøp diger kuleis, finn noe godt fra
+              restauranten og nyt utsikten mens båtene glir forbi.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-band" aria-label="Tjenester på brygga">
+        <article class="service-card">
+          <i data-lucide="shopping-basket"></i>
+          <h3>Butikk hver dag</h3>
+          <p>Dagligvarer, ferske bakevarer, grillmat, sjømat i sesong og det du glemte hjemme.</p>
+        </article>
+        <article class="service-card accent-coral">
+          <i data-lucide="ice-cream-bowl"></i>
+          <h3>Isbar</h3>
+          <p>Store kuler, klassiske smaker og bryggestemning for små og store iskunder.</p>
+        </article>
+        <article class="service-card accent-green">
+          <i data-lucide="utensils"></i>
+          <h3>Restaurant</h3>
+          <p>Sommermat, pizza, drikke og gode pauser med utsikt mot sjø og marina.</p>
+        </article>
+        <article class="service-card accent-yellow">
+          <i data-lucide="fuel"></i>
+          <h3>Drivstoff 24/7</h3>
+          <p>Fyll opp båten når det passer, hele året, rett fra brygga.</p>
+        </article>
+      </section>
+
+      <section class="split-feature" id="mat">
+        <div class="feature-media">
+          <img src="assets/terrasse-kveld.jpg" alt="Terrasse og servering på Tømmerstø Brygge" />
+        </div>
+        <div class="feature-copy">
+          <div class="section-kicker">Mat, is og sjøluft</div>
+          <h2>Gjør turen til et lite høydepunkt.</h2>
+          <p>
+            Kom for en rask handel, bli for isen, maten og utsikten. I juli trekker
+            ferske reker og sommerstemning ekstra folk til brygga, og restauranten
+            gjør kvelden enkel når ingen vil lage middag.
+          </p>
+          <div class="feature-list">
+            <span><i data-lucide="check"></i> Byens største kuleis</span>
+            <span><i data-lucide="check"></i> Restaurant og takeaway</span>
+            <span><i data-lucide="check"></i> Ferske varer i sesong</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" aria-label="Bilder fra Tømmerstø Brygge">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Se stemningen</div>
+            <h2>Brygga i bilder</h2>
+          </div>
+          <p>Sol, båter, isbar, middag og små ærender som plutselig føles som ferie.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery-item large">
+            <img src="assets/brygga-front.jpg" alt="Tømmerstø Brygge sett fra vannet" />
+            <figcaption>Marina og butikk</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/selvbetjent-butikk.jpg" alt="Selvbetjent butikk på Tømmerstø Brygge" />
+            <figcaption>Selvbetjent handel</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/bygg-detalj.jpg" alt="Bygg og uteområde på Tømmerstø Brygge" />
+            <figcaption>Sørlandsro</figcaption>
+          </figure>
+          <figure class="gallery-item wide">
+            <img src="assets/selskapslokale.jpg" alt="Dekket bord i selskapslokalet på Tømmerstø Brygge" />
+            <figcaption>Selskap ved sjøen</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="event-strip">
+        <img src="assets/selskapslokale.jpg" alt="Dekket selskapslokale på Tømmerstø Brygge" />
+        <div>
+          <div class="section-kicker">Selskap ved sjøen</div>
+          <h2>Feiringer med utsikt.</h2>
+          <p>
+            Utenfor høysesongen kan lokalene brukes til selskap, minnemarkering,
+            dåp, konfirmasjon, firmafest og andre samlinger som fortjener en
+            fin ramme.
+          </p>
+          <a class="btn btn-dark" href="tel:+4738020033">
+            <i data-lucide="calendar-heart"></i>
+            Spør om lokale
+          </a>
+        </div>
+      </section>
+
+      <section class="section practical" id="praktisk">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Praktisk før du drar</div>
+            <h2>Raskt inn. Lett ut igjen.</h2>
+          </div>
+          <div class="status-pill" id="openStatus">
+            <i data-lucide="clock"></i>
+            Sjekker åpningstid
+          </div>
+        </div>
+        <div class="info-grid">
+          <article>
+            <i data-lucide="clock-3"></i>
+            <h3>Butikk</h3>
+            <p>Åpen hver dag 07-23. Selvbetjent løsning gjør handelen kjapp.</p>
+          </article>
+          <article>
+            <i data-lucide="ship-wheel"></i>
+            <h3>Marina</h3>
+            <p>Båtplasser, drivstoff og det viktigste for en smidig dag på sjøen.</p>
+          </article>
+          <article>
+            <i data-lucide="package-check"></i>
+            <h3>Post og propan</h3>
+            <p>Post i butikk, propan og hverdagsærender når du er i området.</p>
+          </article>
+          <article>
+            <i data-lucide="star"></i>
+            <h3>Anmeldelser</h3>
+            <p>4,3 av 5 på Google fra 155 anmeldelser. Iskulene nevnes ofte.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit" id="besok">
+        <div class="visit-copy">
+          <div class="section-kicker">Kom innom</div>
+          <h2>Tømmerstøveien 2, 4639 Kristiansand</h2>
+          <p>
+            Legg turen innom for is, kaffe, middag, handel eller drivstoff. Brygga
+            ligger lunt til ved sjøen, akkurat langt nok unna bymaset.
+          </p>
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=T%C3%B8mmerst%C3%B8%20Brygge%2C%20T%C3%B8mmerst%C3%B8veien%202%2C%204639%20Kristiansand" target="_blank" rel="noreferrer">
+              <i data-lucide="navigation"></i>
+              Åpne kart
+            </a>
+            <a class="btn btn-secondary light" href="tel:+4738020033">
+              <i data-lucide="phone"></i>
+              38 02 00 33
+            </a>
+          </div>
+        </div>
+        <div class="map-shell" aria-label="Kart til Tømmerstø Brygge">
+          <iframe
+            title="Kart til Tømmerstø Brygge"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=T%C3%B8mmerst%C3%B8%20Brygge%2C%20T%C3%B8mmerst%C3%B8veien%202%2C%204639%20Kristiansand&output=embed"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Tømmerstø Brygge</strong>
+        <span>Butikk, isbar, restaurant, drivstoff og marina i Kristiansand.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.facebook.com/tommerstobrygge/" target="_blank" rel="noreferrer">Facebook</a>
+        <a href="https://www.visitnorway.no/listings//tommersto-brygge/221629/" target="_blank" rel="noreferrer">Visit Norway</a>
+      </div>
+    </footer>
+  </body>
+</html>

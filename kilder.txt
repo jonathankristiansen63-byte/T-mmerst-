@@ -1,0 +1,14 @@
+Kilder brukt i teksten og bildevalg:
+
+1. Visit Norway: Tømmerstø Brygge
+   https://www.visitnorway.no/listings//tommersto-brygge/221629/
+   Brukt til: butikk, isbar, restaurant, drivstoffsalg, marina, båtutleie og offisielle bryggebilder.
+
+2. Snarkjøp: Tømmerstø Brygge
+   https://www.snarkjop.no/storelocator/tommersto-brygge/
+   Brukt til: butikk hver dag 07-23, drivstoff 24/7, propan, post i butikk, ferske reker i juli, selskapslokale og butikkbilder.
+
+3. Google-informasjon oppgitt av bruker
+   Brukt til: 4,3/5 rating, 155 anmeldelser, adresse Tømmerstøveien 2, 4639 Kristiansand og telefonnummer 38 02 00 33.
+
+Merk: Bildene er lagt lokalt i assets-mappen for demo/nettsideutkast. Avklar rettigheter med bildeeier før kommersiell publisering.
